@@ -1,0 +1,146 @@
+{
+  "projectType": "data-platform",
+  "projectName": "Graph Node",
+  "projectDescription": "A decentralized protocol for indexing and querying blockchain data using GraphQL",
+  "theme": "aspen",
+  "primaryColor": "#1f8ed8",
+  "lightColor": "#eaf5f5",
+  "darkColor": "#665dfc",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "core-concepts/architecture",
+              "core-concepts/subgraphs",
+              "core-concepts/indexing",
+              "core-concepts/querying"
+            ]
+          },
+          {
+            "group": "Running Graph Node",
+            "pages": [
+              "running/docker-setup",
+              "running/from-source",
+              "running/configuration",
+              "running/environment-variables"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/subgraph-manifest",
+              "deployment/deploying-subgraphs",
+              "deployment/multiple-networks"
+            ]
+          },
+          {
+            "group": "Advanced Configuration",
+            "pages": [
+              "advanced/config-file",
+              "advanced/multiple-databases",
+              "advanced/sharding",
+              "advanced/amp-subgraphs"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/graphman",
+              "operations/maintenance",
+              "operations/monitoring",
+              "operations/pruning"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "GraphQL API",
+            "pages": [
+              "api/graphql-api",
+              "api/queries",
+              "api/aggregations",
+              "api/time-travel"
+            ]
+          },
+          {
+            "group": "Graphman CLI",
+            "pages": [
+              "api/graphman-commands",
+              "api/graphman-graphql"
+            ]
+          },
+          {
+            "group": "Subgraph Manifest",
+            "pages": [
+              "api/manifest-spec",
+              "api/data-sources",
+              "api/mappings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/architecture-overview",
+              "development/testing"
+            ]
+          },
+          {
+            "group": "Implementation Details",
+            "pages": [
+              "development/implementation/metadata",
+              "development/implementation/offchain",
+              "development/implementation/sql-interface",
+              "development/implementation/schema-generation"
+            ]
+          },
+          {
+            "group": "Extending Graph Node",
+            "pages": [
+              "development/adding-api-version",
+              "development/chain-integration"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Blockchain data indexing for Ethereum, NEAR, and other networks",
+    "GraphQL API for querying indexed data",
+    "Subgraph deployment and management",
+    "Multi-database sharding support",
+    "WASM runtime for custom data transformations",
+    "Real-time blockchain event processing",
+    "Advanced query features (aggregations, time-travel queries)",
+    "Graphman CLI for operational management"
+  ],
+  "publicApiSurface": [
+    "GraphQL query API (HTTP/WebSocket)",
+    "Subgraph deployment API",
+    "Graphman CLI commands (info, remove, deploy, reassign, rewind, etc.)",
+    "Admin JSON-RPC API",
+    "Index node status API",
+    "Metrics/Prometheus endpoints"
+  ]
+}
