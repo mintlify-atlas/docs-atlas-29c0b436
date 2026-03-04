@@ -1,122 +1,144 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Graph Node",
+  "theme": "aspen",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#1f8ed8",
+    "light": "#eaf5f5",
+    "dark": "#665dfc"
   },
-  "favicon": "/favicon.svg",
+  "logo": {
+    "light": "https://media.brand.dev/a0757c03-73c4-4958-9122-905497022246.png",
+    "dark": "https://media.brand.dev/4a238e3d-b7e6-4eca-beda-bca5e6e1a274.png"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/graphprotocol/graph-node"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/graphprotocol/graph-node"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "development"
+              "installation"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "core-concepts/architecture",
+              "core-concepts/subgraphs",
+              "core-concepts/indexing",
+              "core-concepts/querying"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Running Graph Node",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "running/docker-setup",
+              "running/from-source",
+              "running/configuration",
+              "running/environment-variables"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Deployment",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "deployment/subgraph-manifest",
+              "deployment/deploying-subgraphs",
+              "deployment/multiple-networks"
+            ]
+          },
+          {
+            "group": "Advanced Configuration",
+            "pages": [
+              "advanced/config-file",
+              "advanced/multiple-databases",
+              "advanced/sharding",
+              "advanced/amp-subgraphs"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/graphman",
+              "operations/maintenance",
+              "operations/monitoring",
+              "operations/pruning"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "API Reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "GraphQL API",
             "pages": [
-              "api-reference/introduction"
+              "api/graphql-api",
+              "api/queries",
+              "api/aggregations",
+              "api/time-travel"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Graphman CLI",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "api/graphman-commands",
+              "api/graphman-graphql"
+            ]
+          },
+          {
+            "group": "Subgraph Manifest",
+            "pages": [
+              "api/manifest-spec",
+              "api/data-sources",
+              "api/mappings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/contributing",
+              "development/architecture-overview",
+              "development/testing"
+            ]
+          },
+          {
+            "group": "Implementation Details",
+            "pages": [
+              "development/implementation/metadata",
+              "development/implementation/offchain",
+              "development/implementation/sql-interface",
+              "development/implementation/schema-generation"
+            ]
+          },
+          {
+            "group": "Extending Graph Node",
+            "pages": [
+              "development/adding-api-version",
+              "development/chain-integration"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
